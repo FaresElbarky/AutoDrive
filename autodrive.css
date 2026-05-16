@@ -1,0 +1,113 @@
+.nav-link:hover{
+    color: #ffc107 !important;
+}
+
+.modal-footer .btn-warning:hover{
+    background-color: black !important;
+    color: white !important;
+}
+#home{
+    background: url(cover.jpeg) !important;
+    padding-bottom: 300px;
+    padding-top: 50px;;
+    color: white;
+}
+#home h1{
+    margin-top: 150px !important;
+}
+@media (max-width:725px) {
+    .display-5 {
+        font-size: 40px !important;
+    }
+    .position-relative {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        /* margin-left: 30px; */
+    }
+}
+
+@media (min-width:320px) and (max-width:375px) {
+    .position-relative {
+        margin-left: 0;
+    }
+}
+
+@media (min-width:375px) and (max-width:426px) {
+    .position-relative {
+        /* margin-left: 50px; */
+    }
+}
+
+@media (min-width:426px) and (max-width:769px) {
+    .position-relative {
+        /* margin-left: 40px; */
+        margin-top: 20px;
+    }
+}
+.navbar{
+    position: fixed !important;
+    top: 0 !important;
+    width: 100% !important;
+    z-index: 1 !important;
+}
+.card-body{
+    border: none !important;
+}
+#featuredcars{
+    background-color: rgba(210, 210, 210, 0.344);
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+#choose{
+    background-color: rgba(210, 210, 210, 0.344);
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.top-0{}
+
+.fa-shield{
+    font-size: 3.5rem ;
+}
+.about-header{
+    padding-top: 50px !important;
+    padding-bottom: 50px;
+    background: linear-gradient(to right, rgb(0, 0, 25) , rgba(1, 1, 68, 0.784));
+    color: white;
+}
+.about-grid{
+    display: grid;
+    grid-template-columns: auto auto;
+    margin-top: 40px;
+    gap: 20px;
+}
+.custom-grid{
+    display: flex;
+    gap: 10px;
+}
+.custom-grid i{
+    
+    background-color: #ffc107;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    padding-left: 20px;
+    padding-top: 18px;
+}
+.custom-grid h5{
+    font-size: 15px;
+    font-weight: bold;
+}
+#about{
+    background-color: rgba(210, 210, 210, 0.344);
+    padding-bottom: 50px;
+}
+#cars{
+    background-color: rgba(210, 210, 210, 0.344);
+    padding-bottom: 20px;
+}
+.about-grid2{
+    display: grid;
+    grid-template-columns: auto;
+    gap: 30px;
+}
